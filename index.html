@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lights Out - Lab 6</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Lights Out</h1>
+        <p class="subtitle">Turn off all lights</p>
+
+        <div class="panel">
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="label">Moves</span>
+                    <span id="moves">0</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="label">Best target</span>
+                    <span id="target">0</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="label">Time</span>
+                    <span id="timer">00:00</span>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button id="newGameBtn" type="button">New Game</button>
+                <button id="restartBtn" type="button">Restart</button>
+            </div>
+        </div>
+
+        <div id="statusMessage" class="status-message">Press New Game to start</div>
+
+        <div id="board" class="board" aria-label="Lights Out game board"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    color: #222;
+    text-align: center;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 4px 12px 8px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.subtitle {
+    margin: 0 0 6px;
+    font-size: 14px;
+    color: #555;
+}
+
+.panel {
+    border: 1px solid #d0d0d0;
+    border-radius: 12px;
+    padding: 8px;
+    background: #f8f8f8;
+    margin-bottom: 8px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.stat-card {
+    flex: 1;
+    border: 1px solid #d0d0d0;
+    border-radius: 10px;
+    padding: 8px 6px;
+    background: white;
+}
+
+.label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #555;
+}
+
+.stat-card span:last-child {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#newGameBtn {
+    background: #41b85a;
+    color: white;
+}
+
+#restartBtn {
+    background: #2f80ed;
+    color: white;
+}
+
+.status-message {
+    margin: 14px 0 10px;
+    font-size: 15px;
+    color: #555;
+    text-align: center;
+}
+
+.board {
+    width: 430px;
+    height: 430px;
+    margin: 18px auto 0;
+    padding: 8px;
+    border: 1px solid #d0d0d0;
+    border-radius: 12px;
+    background: #f8f8f8;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 6px;
+}
+
+.cell {
+    border: 1px solid #bdbdbd;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cell.on {
+    background: #f3e2a0;
+}
+
+.cell.off {
+    background: #d9d9d9;
+}
